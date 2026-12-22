@@ -31,8 +31,8 @@ Unlike generic SEO checklists or speculative "GEO score" calculators, every rule
 
 ### Claude Code
 ```bash
-# Add as a local marketplace or directly from GitHub after publishing:
-claude plugin marketplace add <your-github-user>/ecom-seo-geo-skills
+# Add as a local marketplace or directly from GitHub:
+claude plugin marketplace add zhoushunke0613/ecom-seo-geo-skills
 claude plugin install ecom-seo-geo-skills
 ```
 Or copy individual skill folders from `skills/` into `~/.claude/skills/` or `<project>/.claude/skills/`.

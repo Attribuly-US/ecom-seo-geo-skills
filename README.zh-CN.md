@@ -33,7 +33,7 @@
 
 ### Claude Code
 ```bash
-claude plugin marketplace add <你的 GitHub 用户名>/ecom-seo-geo-skills
+claude plugin marketplace add zhoushunke0613/ecom-seo-geo-skills
 claude plugin install ecom-seo-geo-skills
 ```
 或直接把 `skills/` 下的目录复制到 `~/.claude/skills/` 或项目内 `.claude/skills/`。
