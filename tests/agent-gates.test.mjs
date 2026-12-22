@@ -1,3 +1,5 @@
+import { execFileSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import {
@@ -128,5 +130,18 @@ describe("seo-agent-eval-gates / fact-gate-check", () => {
       candidate: { ...base, miniDirectFirstTextP50Ms: 8000, nonSeoViolations: 1 },
     });
     assert.equal(leakFail.status, "fail");
+  });
+});
+
+describe("seo-agent-eval-gates / fact-gate-check CLI", () => {
+  it("reads full amounts from the sample: accepts the correct answer and rejects the sign flip", () => {
+    const script = fileURLToPath(new URL("../skills/seo-agent-eval-gates/scripts/fact-gate-check.mjs", import.meta.url));
+    const sample = fileURLToPath(new URL("../examples/synthetic-store-snapshot.json", import.meta.url));
+    const out = JSON.parse(execFileSync(process.execPath, [script, sample], { encoding: "utf8" }));
+    assert.equal(out.goodRev.ok, true);
+    assert.equal(out.goodRev.extracted.signedMinor, 184250);
+    assert.equal(out.goodDelta.ok, true);
+    assert.equal(out.goodDelta.extracted.raw, "-£315.00");
+    assert.equal(out.caughtSignFlip.category, "fact_sign_mismatch");
   });
 });
