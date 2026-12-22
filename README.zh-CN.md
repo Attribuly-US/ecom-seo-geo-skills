@@ -2,6 +2,8 @@
 
 [English](./README.md)
 
+姊妹仓库：[`Attribuly-US/ecom-attribution-skills`](https://github.com/Attribuly-US/ecom-attribution-skills)（多平台归因对账、引荐与旅程清洗、4–8 周 DiD 增量实验、CAPI/追踪审计与暗社交三角印证）。
+
 一套经过真实多币种电商独立站与 AI 搜索监测实践打磨的开源 Skill 集合，覆盖 **营收优先的电商 SEO**、**证据级 GEO（AI 搜索可见性）诊断**、**竞品商业政策与价格定位**、**付费 SEO API 计费护栏** 以及 **生产级 AI Agent 提速与事实核对门禁**。
 
 附带 **零外部依赖的可运行 Node.js 校验脚本** 与完整自动化单元测试，兼容 Claude Code、Antigravity、Codex、Cursor 等主流 Agent 平台。

@@ -2,6 +2,8 @@
 
 [简体中文](./README.zh-CN.md)
 
+Companion repository: [`Attribuly-US/ecom-attribution-skills`](https://github.com/Attribuly-US/ecom-attribution-skills) (Multi-Touch Attribution Reconciliation, Journey Hygiene, DiD Incrementality Uplift, CAPI/Tracking Audits & Dark Social Triangulation).
+
 Battle-tested, **revenue-first E-Commerce SEO**, **evidence-grade GEO (AI search visibility)**, **competitor commercial policy intelligence**, **paid SEO API cost guardrails**, and **production AI agent evaluation gates** — packaged as cross-agent skills with **zero-dependency runnable Node.js scripts** and automated unit tests.
 
 Unlike generic SEO checklists or speculative "GEO score" calculators, every rule and script in this repository comes from real production failure modes caught on live multi-currency e-commerce storefronts and AI search monitoring pipelines:
