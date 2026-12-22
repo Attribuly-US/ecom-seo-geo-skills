@@ -205,20 +205,20 @@ if (process.argv[1] && pathToFileURL(process.argv[1]).href === import.meta.url) 
   const ev = snap.agentEval ?? snap;
   const goodRev = verifySignedMoneyFact({
     answer: ev.goodAnswer,
-    anchorRe: /net revenue[^.,\n]{0,30}/i,
+    anchorRe: /net revenue[^\n]{0,30}/i,
     expectedMinor: ev.toolOutput.linearOrganicRevenueCents,
     expectedCurrency: ev.toolOutput.currency,
     basisPatterns: [/2026-12-14/, /2026-12-20/, /Linear/i],
   });
   const goodDelta = verifySignedMoneyFact({
     answer: ev.goodAnswer,
-    anchorRe: /(?:down|up)[^.\n]{0,25}/i,
+    anchorRe: /\b(?:down|up)\b[^\n]{0,25}/i,
     expectedMinor: ev.toolOutput.deltaCents,
     expectedCurrency: ev.toolOutput.currency,
   });
   const caughtSignFlip = verifySignedMoneyFact({
     answer: ev.badSignFlipAnswer,
-    anchorRe: /(?:down|up)[^.\n]{0,25}/i,
+    anchorRe: /\b(?:down|up)\b[^\n]{0,25}/i,
     expectedMinor: ev.toolOutput.deltaCents,
     expectedCurrency: ev.toolOutput.currency,
   });
