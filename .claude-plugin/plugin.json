@@ -1,0 +1,13 @@
+{
+  "name": "ecom-seo-geo-skills",
+  "version": "1.0.0",
+  "description": "Revenue-first E-Commerce SEO, Evidence-Grade GEO, Competitor Policy Intelligence, Paid API Cost Guardrails, and AI Agent Fact/Latency Gates.",
+  "license": "MIT",
+  "skills": [
+    "./skills/ecom-seo-revenue",
+    "./skills/ecom-geo-evidence",
+    "./skills/ecom-competitor-policy",
+    "./skills/seo-api-cost-guard",
+    "./skills/seo-agent-eval-gates"
+  ]
+}

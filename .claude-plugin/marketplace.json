@@ -1,0 +1,13 @@
+{
+  "name": "ecom-seo-geo-skills",
+  "description": "Production-tested E-Commerce SEO, Evidence-Grade GEO, Competitor Policy Intelligence, API Cost Guardrails, and AI Agent Evaluation Gates.",
+  "plugins": [
+    {
+      "name": "ecom-seo-geo-skills",
+      "source": "./",
+      "description": "5 modular skills + zero-dependency Node.js verification scripts for revenue-first e-commerce SEO, market-isolated GEO diagnosis, multi-currency competitor policy extraction, SERP cost guardrails, and agent reliability gates.",
+      "version": "1.0.0",
+      "license": "MIT"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "store": {
+    "name": "Northvale Apparel UK",
+    "domain": "northvaleapparel.example",
+    "market": "GB",
+    "currency": "GBP",
+    "snapshotDate": "2026-12-21"
+  },
+  "seo": {
+    "organicOrders": {
+      "assistedOrders": [
+        { "orderId": "ord-1001", "organicPaths": ["/collections/occasion-dresses"] },
+        { "orderId": "ord-1002", "organicPaths": ["/collections/evening-gowns"] },
+        { "orderId": "ord-1003", "organicPaths": ["/checkout/shipping"] },
+        { "orderId": "ord-1004", "organicPaths": ["/cart"] },
+        { "orderId": "ord-1005", "organicPaths": ["/collections/occasion-dresses"] }
+      ],
+      "lastClickOrderIds": ["ord-1001", "ord-1002", "ord-9999"],
+      "gscClicks": 1200
+    },
+    "planActions": [
+      {
+        "id": "search:/collections/black-tie#0",
+        "area": "search",
+        "deferred": false,
+        "estimate": { "lowCents": 41000, "highCents": 128000 }
+      },
+      {
+        "id": "search:/collections/winter-holiday#0",
+        "area": "search",
+        "deferred": true,
+        "estimate": { "lowCents": 95000, "highCents": 180000 }
+      },
+      {
+        "id": "search:/collections/new-arrivals#0",
+        "area": "search",
+        "deferred": false,
+        "estimate": null
+      }
+    ],
+    "competitorEscalationChecks": [
+      {
+        "targetQuery": "bridesmaid dresses",
+        "targetMarket": "GB",
+        "ourPosition": 6.4,
+        "competitorRankings": [
+          { "domain": "briarwoodstudio.example", "query": "petite bridesmaid dresses", "market": "GB", "position": 2 },
+          { "domain": "lindenco.example", "query": "bridesmaid dresses rental", "market": "GB", "position": 3 }
+        ]
+      },
+      {
+        "targetQuery": "evening gowns",
+        "targetMarket": "GB",
+        "ourPosition": 8.2,
+        "competitorRankings": [
+          { "domain": "briarwoodstudio.example", "query": "Evening Gowns", "market": "GB", "position": 3, "snapshotDate": "2026-12-20" }
+        ]
+      }
+    ],
+    "cannibalizationChecks": [
+      {
+        "query": "black tie dresses",
+        "pages": [
+          { "path": "/collections/black-tie", "kind": "collection", "impressions": 9600, "persistentAcrossWindow": true },
+          { "path": "/products/velvet-maxi-01", "kind": "product", "impressions": 300, "persistentAcrossWindow": true }
+        ]
+      }
+    ]
+  },
+  "geo": {
+    "quotes": [
+      { "engine": "chatgpt", "quote": "Returns are not free; a £6.99 fee per return parcel applies. Trustpilot +2" },
+      { "engine": "gemini", "quote": "Returns are not free; a GBP 6.99 fee per return parcel applies." },
+      { "engine": "perplexity", "quote": "Returns are free within 28 days of delivery." },
+      { "engine": "chatgpt", "quote": "Returns are not free; a €6.99 fee per return parcel applies." }
+    ],
+    "concernChecks": [
+      {
+        "market": "GB",
+        "batches": [
+          { "market": "GB", "date": "2026-12-20", "period": "current", "complete": true, "answers": 310 },
+          { "market": "GB", "date": "2026-12-21", "period": "current", "complete": true, "answers": 320 },
+          { "market": "US", "date": "2026-11-28", "period": "previous", "complete": true, "answers": 400 }
+        ],
+        "currentHits": 11,
+        "aspectMentions": 54,
+        "previousHits": 0
+      }
+    ],
+    "aiReferrals": {
+      "sessions": 420,
+      "ordersWithAiVisit": 18,
+      "linearRevenueCents": 129600,
+      "currency": "GBP"
+    }
+  },
+  "competitorPolicy": {
+    "targetMarket": "GB",
+    "own": {
+      "returnText": "Returns within 14 days. Returns are not free; a £6.99 return label fee is deducted.",
+      "shippingText": "Free UK standard shipping on orders over £70."
+    },
+    "competitors": [
+      {
+        "name": "Briarwood Studio",
+        "status": "ok",
+        "returnText": "28 days return window. Return fee of GBP 3.95 per parcel.",
+        "shippingText": "Free shipping over €250 / $250 / £250 worldwide.",
+        "promoText": "Made with 80% recycled fabric. Winter Sale: Save 12.5% off sitewide!"
+      },
+      {
+        "name": "Cove Dresses",
+        "status": "blocked",
+        "returnText": "",
+        "shippingText": "",
+        "promoText": ""
+      }
+    ],
+    "priceBenchmarks": [
+      {
+        "ownUnitMedian": 68,
+        "ownDomains": ["northvaleapparel.example"],
+        "targetCurrency": "GBP",
+        "listings": [
+          { "domain": "northvaleapparel.example", "currency": "GBP", "unitPrice": 65 },
+          { "domain": "briarwoodstudio.example", "currency": "GBP", "unitPrice": 42 },
+          { "domain": "lindenco.example", "currency": "GBP", "unitPrice": 64 },
+          { "domain": "harborstyle.example", "currency": "GBP", "unitPrice": 79 },
+          { "domain": "luxehouse.example", "currency": "GBP", "unitPrice": 480 },
+          { "domain": "unknownshop.example", "currency": "", "unitPrice": 55 }
+        ]
+      }
+    ]
+  },
+  "agentEval": {
+    "toolOutput": {
+      "path": "/collections/occasion-dresses",
+      "period": { "from": "2026-12-14", "to": "2026-12-20" },
+      "currency": "GBP",
+      "linearOrganicRevenueCents": 184250,
+      "deltaCents": -31500
+    },
+    "goodAnswer": "Between 2026-12-14 and 2026-12-20, Linear organic attributed net revenue was £1,842.50, down -£315.00 vs the prior 7-day period.",
+    "badSignFlipAnswer": "Between 2026-12-14 and 2026-12-20, Linear organic attributed net revenue was £1,842.50, up +£315.00 vs the prior 7-day period."
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "skills": [
+    { "name": "ecom-seo-revenue", "path": "../skills/ecom-seo-revenue" },
+    { "name": "ecom-geo-evidence", "path": "../skills/ecom-geo-evidence" },
+    { "name": "ecom-competitor-policy", "path": "../skills/ecom-competitor-policy" },
+    { "name": "seo-api-cost-guard", "path": "../skills/seo-api-cost-guard" },
+    { "name": "seo-agent-eval-gates", "path": "../skills/seo-agent-eval-gates" }
+  ]
+}
